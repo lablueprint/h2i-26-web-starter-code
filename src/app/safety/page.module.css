@@ -1,0 +1,246 @@
+.loading {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: #D4611A;
+  background: #FAF7F2;
+}
+
+.page {
+  min-height: 100vh;
+  background: #FAF7F2;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  padding-bottom: 60px;
+}
+
+.topRow {
+  display: flex;
+  gap: 20px;
+  padding: 28px 36px;
+  align-items: flex-start;
+}
+
+.headerCard {
+  flex: 1.2;
+  border-radius: 20px;
+  padding: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 140px;
+}
+
+.headerContent {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.headerTitle {
+  font-size: 1.4rem;
+  color: white;
+  line-height: 1.4;
+}
+
+.headerSub {
+  font-size: 0.95rem;
+  color: rgba(255,255,255,0.9);
+}
+
+.headerEmoji {
+  font-size: 3.5rem;
+  flex-shrink: 0;
+}
+
+.startBtn {
+  background: white;
+  color: #D4611A;
+  border: none;
+  border-radius: 24px;
+  padding: 12px 28px;
+  font-size: 1rem;
+  font-family: inherit;
+  align-self: flex-start;
+  margin-top: 4px;
+}
+
+.startBtn:hover {
+  opacity: 0.9;
+}
+
+.quizSection {
+  display: flex;
+  gap: 24px;
+  padding: 8px 36px 24px;
+  flex: 1;
+}
+
+.quizLeft {
+  flex: 1;
+}
+
+.quizRight {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.quizBox {
+  background: white;
+  border: 3px solid #D4611A;
+  border-radius: 20px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  height: 100%;
+}
+
+.quizHeader {
+  font-size: 1.1rem;
+  color: #D4611A;
+  text-align: center;
+  border-bottom: 2px solid #f0d8c8;
+  padding-bottom: 12px;
+}
+
+.questionText {
+  font-size: 0.95rem;
+  color: #333;
+  line-height: 1.8;
+}
+
+.optionsGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.optionBtn {
+  background: white;
+  border: 2px solid #D4611A;
+  border-radius: 12px;
+  padding: 14px 20px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  color: #D4611A;
+  text-align: center;
+  transition: background 0.15s;
+}
+
+.optionBtn:hover {
+  background: #fff3ec;
+}
+
+.correct {
+  background: #d4edda !important;
+  border-color: #28a745 !important;
+  color: #155724 !important;
+}
+
+.wrong {
+  background: #f8d7da !important;
+  border-color: #dc3545 !important;
+  color: #721c24 !important;
+}
+
+.nextBtn {
+  background: #D4611A;
+  color: white;
+  border: none;
+  border-radius: 24px;
+  padding: 14px 32px;
+  font-size: 1rem;
+  font-family: inherit;
+  align-self: flex-end;
+  margin-top: 4px;
+}
+
+.nextBtn:hover {
+  opacity: 0.88;
+}
+
+.emptySection {
+  padding: 40px 36px;
+  text-align: center;
+}
+
+.emptyText {
+  color: #888;
+  font-size: 1rem;
+}
+
+.completeSection {
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.completeCard {
+  background: white;
+  border: 3px solid #D4611A;
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  max-width: 400px;
+}
+
+.completeEmoji {
+  font-size: 3rem;
+}
+
+.completeText {
+  color: #D4611A;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.bottomDecoration {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.bottomRoad {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 60px solid #2d2d2d;
+  clip-path: inset(0 0 0 50%);
+  opacity: 0.15;
+}
+
+.helmetDecor {
+  position: fixed;
+  bottom: 40px;
+  right: 40px;
+  font-size: 5rem;
+  opacity: 0.2;
+  pointer-events: none;
+}
+
+.bottomBikes {
+  position: fixed;
+  bottom: 8px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 1.3rem;
+  letter-spacing: 5px;
+  white-space: nowrap;
+  overflow: hidden;
+  pointer-events: none;
+}

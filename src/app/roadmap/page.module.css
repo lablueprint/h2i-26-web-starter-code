@@ -1,0 +1,190 @@
+.loading {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: #D4611A;
+  background: #FAF7F2;
+}
+
+.page {
+  min-height: 100vh;
+  background: #FAF7F2;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+  padding-bottom: 60px;
+}
+
+.left {
+  flex: 1.1;
+  display: flex;
+  flex-direction: column;
+  padding: 32px 20px 20px 40px;
+  position: relative;
+}
+
+.headerCard {
+  background: white;
+  border: 3px solid #D4611A;
+  border-radius: 30px;
+  padding: 18px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  gap: 16px;
+}
+
+.headerText {
+  font-size: 1.2rem;
+  color: #D4611A;
+}
+
+.route1Badge {
+  background: white;
+  border: 2px solid #D4611A;
+  color: #D4611A;
+  border-radius: 20px;
+  padding: 8px 24px;
+  font-size: 1rem;
+  white-space: nowrap;
+}
+
+.roadWrapper {
+  position: relative;
+  flex: 1;
+  min-height: 480px;
+}
+
+.roadSvg {
+  width: 100%;
+  height: 100%;
+  max-height: 600px;
+}
+
+.routeNode {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  border-radius: 30px;
+  padding: 10px 22px;
+  font-size: 1rem;
+  font-family: inherit;
+  text-align: center;
+  white-space: nowrap;
+  z-index: 2;
+}
+
+.unlocked {
+  background: #D4611A;
+  box-shadow: 0 4px 12px rgba(212, 97, 26, 0.4);
+}
+
+.locked {
+  background: #999;
+  opacity: 0.85;
+}
+
+.nodeName {
+  color: white;
+}
+
+.nodeLink {
+  color: white;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.lockIcon {
+  font-size: 0.8rem;
+  margin-left: 4px;
+}
+
+.starDecoration {
+  position: absolute;
+  font-size: 2.4rem;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}
+
+.gemDecoration {
+  position: absolute;
+  font-size: 1.8rem;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}
+
+.hint {
+  color: #D4611A;
+  font-size: 1.1rem;
+  margin-top: 16px;
+  padding-left: 8px;
+  line-height: 1.5;
+}
+
+.right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 32px 40px 20px 20px;
+  justify-content: center;
+}
+
+.sideCard {
+  border-radius: 20px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.sideCardContent {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  flex: 1;
+}
+
+.sideCardTitle {
+  font-size: 1.1rem;
+  color: white;
+  line-height: 1.4;
+}
+
+.sideCardBtn {
+  background: white;
+  color: #D4611A;
+  border: none;
+  border-radius: 24px;
+  padding: 12px 24px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  display: inline-block;
+  text-align: center;
+  max-width: 180px;
+}
+
+.sideCardBtn:hover {
+  opacity: 0.9;
+}
+
+.sideCardEmoji {
+  font-size: 3rem;
+  flex-shrink: 0;
+}
+
+.bottomBikes {
+  position: fixed;
+  bottom: 8px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 1.4rem;
+  letter-spacing: 6px;
+  white-space: nowrap;
+  overflow: hidden;
+  pointer-events: none;
+}
